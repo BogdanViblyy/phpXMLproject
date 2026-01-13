@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<opilased>
+    <opilane>
+        <nimi>Juku</nimi>
+        <isikukood>123451</isikukood>
+        <eriala>Tarkvara arendaja</eriala>
+        <elukoht>
+            <linn>Tallinn</linn>
+            <vald>Harjumaa</vald>
+        </elukoht>
+    </opilane>
+    <opilane>
+        <nimi>Juss</nimi>
+        <isikukood>534551</isikukood>
+        <eriala>Kummipardi disainer</eriala>
+        <elukoht>
+            <linn>Polli</linn>
+            <maakond>Viljandimaa</maakond>
+        </elukoht>
+    </opilane>
+    <opilane>
+        <nimi>Peeter</nimi>
+        <isikukood>4344451</isikukood>
+        <eriala>Tehniline tugi</eriala>
+        <elukoht>
+            <linn>Põlva</linn>
+            <maakond>Põlvamaa</maakond>
+        </elukoht>
+    </opilane>
+    <opilane>
+        <nimi>Hanna</nimi>
+        <isikukood>1123451</isikukood>
+        <eriala>Kirurg</eriala>
+        <elukoht>
+            <linn>Pärnu</linn>
+            <maakond>Pärnumaa</maakond>
+        </elukoht>
+    </opilane>
+    <opilane>
+        <nimi>Karlos</nimi>
+        <isikukood>9223451</isikukood>
+        <eriala>Töötu</eriala>
+        <elukoht>
+            <linn>Tallinn</linn>
+            <maakond>Harjumaa</maakond>
+        </elukoht>
+    </opilane>
+</opilased>
